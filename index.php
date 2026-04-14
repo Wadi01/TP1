@@ -14,7 +14,7 @@
         <title>Document</title>
     </head>
     <body>
-        
+        Salut
     </body>
     </html>
 </body>
