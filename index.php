@@ -6,6 +6,17 @@
     <title>Document</title>
 </head>
 <body>
-    Bonjour
+    Bonjour tout le monde <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+    </head>
+    <body>
+        Salut  
+        J'espère que tu vas bien
+    </body>
+    </html>
 </body>
 </html>
